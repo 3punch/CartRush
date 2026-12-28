@@ -1,0 +1,21 @@
+# Local tooling: portable Godot engine, export templates and logs (not part of the source)
+tools/godot/
+tools/export_templates.tpz
+tools/*.txt
+tools/new_decor.txt
+
+# Exported builds (published as GitHub Release assets instead)
+build/
+
+# Godot import cache
+project/.godot/
+.godot/
+
+# Local workspace memory / internal notes
+.workbuddy-ai/
+
+# Misc
+*.log
+
+tools/godot.zip
+*.miora
